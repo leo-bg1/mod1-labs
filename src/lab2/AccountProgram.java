@@ -1,5 +1,9 @@
 package lab2;
 
+import java.util.ArrayList;
+import java.util.Collections;
+
+
 public class AccountProgram {
 
     public static void main(String[] args) {
@@ -21,6 +25,17 @@ public class AccountProgram {
 
         for (Account account : accounts) {
             System.out.println(account.getDetails());
+            
+        ArrayList<Account> accountList = new ArrayList<>();
+        accountList.add(new Account(100, "Bob", 1000));
+        accountList.add(new Account(500, "Linda", 3000));
+        accountList.add(new Account(300, "David", 2000));
+        Collections.sort(accountList);
+        
+        for (Account sortedAccount : accountList) {
+        	System.out.println(sortedAccount.getDetails());
+        	
+        }
         }
 
         // Interest experiment

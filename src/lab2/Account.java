@@ -1,6 +1,6 @@
 package lab2;
 
-public class Account {
+public class Account implements Comparable<Account>{
 
     private int id;
     private String owner;
@@ -35,4 +35,10 @@ public class Account {
     public String getDetails() {
         return id + ", " + owner + ", " + balance;
     }
+
+	@Override
+	public int compareTo(Account other) {
+		// TODO Auto-generated method stub
+		return (int)(this.balance-other.balance);
+	}
 }
